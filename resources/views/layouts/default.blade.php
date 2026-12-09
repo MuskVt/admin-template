@@ -2,9 +2,15 @@
 
     <x-slot:title>{{ $title }} </x-slot:title>
 
-    <div class="card shadow p-3-">
-        <h4 class="fw-bold">{{ $title }}</h4>
+    <div class="dash-card mb-3">
+        <h3 class="fw-bold">{{ $title }}</h3>
     </div>
+
+    <div class="dash-card">
+
+    </div>
+
+
 
     @push('modals')
     @endpush
